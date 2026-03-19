@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<!-- saved from url=(0067)#orcamento -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sulintech — Assistência Técnica Especializada</title>
+<link href="./Sulintech — Assistência Técnica Especializada_files/css2" rel="stylesheet">
+<style>
+:root {
+  --bg: #05070f;
+  --bg2: #080c18;
+  --bg3: #0c1020;
+  --cyan: #00f5ff;
+  --cyan2: #00c4cc;
+  --magenta: #ff2d78;
+  --yellow: #f5e642;
+  --text: #d0e4f0;
+  --muted: #5a7a90;
+  --dim: #1e2d3d;
+  --border: rgba(0,245,255,0.12);
+  --border2: rgba(0,245,255,0.3);
+  --glow: 0 0 16px rgba(0,245,255,0.35);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Exo 2',sans-serif;font-size:16px;line-height:1.7;overflow-x:hidden;}
+body::after{content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.04) 2px,rgba(0,0,0,0.04) 4px);}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(0,245,255,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,255,0.04) 1px,transparent 1px);
+  background-size:60px 60px;}
+.corner{position:absolute;width:18px;height:18px;}
+.corner-tl{top:0;left:0;border-top:2px solid var(--cyan);border-left:2px solid var(--cyan);}
+.corner-tr{top:0;right:0;border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);}
+.corner-bl{bottom:0;left:0;border-bottom:2px solid var(--cyan);border-left:2px solid var(--cyan);}
+.corner-br{bottom:0;right:0;border-bottom:2px solid var(--cyan);border-right:2px solid var(--cyan);}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 5%;height:64px;
+  background:rgba(5,7,15,0.92);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);}
+.nav-logo{font-family:'Orbitron',sans-serif;font-weight:900;font-size:18px;color:var(--text);text-decoration:none;letter-spacing:2px;}
+.nav-logo span{color:var(--cyan);text-shadow:var(--glow);}
+.nav-links{display:flex;gap:32px;list-style:none;}
+.nav-links a{font-size:13px;color:var(--muted);text-decoration:none;letter-spacing:0.08em;text-transform:uppercase;transition:color .2s;}
+.nav-links a:hover{color:var(--cyan);}
+.nav-cta{font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.1em;
+  padding:10px 20px;border-radius:4px;
+  border:1px solid var(--cyan);color:var(--cyan);background:rgba(0,245,255,0.06);
+  text-decoration:none;text-transform:uppercase;transition:all .2s;white-space:nowrap;}
+.nav-cta:hover{background:var(--cyan);color:#05070f;box-shadow:var(--glow);}
+.hero{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 5% 80px;overflow:hidden;}
+.hero-line{position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);opacity:0.3;}
+.hero-line.top{top:80px;}
+.hero-line.bot{bottom:80px;}
+.hero-glow-orb{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,245,255,0.08) 0%,transparent 65%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border2);background:rgba(0,245,255,0.05);color:var(--cyan);font-size:11px;font-weight:600;padding:6px 18px;border-radius:2px;margin-bottom:28px;letter-spacing:0.14em;text-transform:uppercase;animation:fadeUp .6s ease both;}
+.hero-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:var(--glow);animation:blink 1.6s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.2;}}
+h1{font-family:'Orbitron',sans-serif;font-size:clamp(32px,5.5vw,68px);font-weight:900;line-height:1.05;letter-spacing:-1px;color:var(--text);max-width:860px;animation:fadeUp .7s .1s ease both;}
+h1 .hl{color:var(--cyan);text-shadow:0 0 30px rgba(0,245,255,0.5);}
+h1 .hl2{color:var(--magenta);text-shadow:0 0 30px rgba(255,45,120,0.4);}
+.hero-sub{margin-top:22px;font-size:17px;color:var(--muted);max-width:560px;font-weight:300;animation:fadeUp .7s .2s ease both;}
+.hero-actions{display:flex;gap:14px;margin-top:44px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .3s ease both;}
+.btn-primary{font-family:'Orbitron',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.1em;padding:15px 36px;border-radius:4px;background:var(--cyan);color:#05070f;text-decoration:none;border:none;cursor:pointer;text-transform:uppercase;transition:all .2s;box-shadow:0 0 24px rgba(0,245,255,0.3);}
+.btn-primary:hover{box-shadow:0 0 40px rgba(0,245,255,0.6);transform:translateY(-1px);}
+.btn-ghost{font-family:'Orbitron',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.1em;padding:15px 36px;border-radius:4px;background:transparent;border:1px solid var(--border2);color:var(--cyan);text-decoration:none;cursor:pointer;text-transform:uppercase;transition:all .2s;}
+.btn-ghost:hover{background:rgba(0,245,255,0.06);}
+.hero-devices{display:flex;gap:16px;margin-top:60px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .4s ease both;}
+.device-chip{display:flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid var(--dim);border-radius:4px;padding:8px 16px;font-size:13px;color:var(--muted);transition:border-color .2s,color .2s;}
+.device-chip:hover{border-color:var(--border2);color:var(--cyan);}
+.device-chip svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;flex-shrink:0;}
+.hero-stats{display:flex;gap:0;margin-top:64px;border:1px solid var(--border);border-radius:4px;overflow:hidden;animation:fadeUp .7s .5s ease both;flex-wrap:wrap;}
+.stat{padding:24px 40px;border-right:1px solid var(--border);text-align:center;flex:1;min-width:120px;}
+.stat:last-child{border-right:none;}
+.stat-num{font-family:'Orbitron',sans-serif;font-size:30px;font-weight:900;color:var(--cyan);text-shadow:var(--glow);letter-spacing:-1px;}
+.stat-label{font-size:12px;color:var(--muted);margin-top:3px;letter-spacing:0.04em;text-transform:uppercase;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+section{position:relative;z-index:1;padding:90px 5%;}
+.section-tag{font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px;display:flex;align-items:center;gap:10px;}
+.section-tag::before{content:'//';opacity:0.5;}
+.section-title{font-family:'Orbitron',sans-serif;font-size:clamp(22px,3vw,38px);font-weight:900;letter-spacing:-0.5px;color:var(--text);line-height:1.15;}
+.section-sub{font-size:15px;color:var(--muted);max-width:500px;margin-top:12px;font-weight:300;}
+.section-header{margin-bottom:56px;}
+#orcamento{background:var(--bg2);}
+.orc-wrap{max-width:760px;margin:0 auto;}
+.orc-card{position:relative;background:var(--bg3);border:1px solid var(--border2);border-radius:6px;padding:44px;overflow:hidden;}
+.orc-card::before{content:'PRÉ-ORÇAMENTO';position:absolute;top:16px;right:20px;font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:0.2em;color:var(--dim);}
+.orc-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--magenta),var(--cyan));background-size:200% 100%;animation:scanline 3s linear infinite;}
+@keyframes scanline{0%{background-position:0% 0%;}100%{background-position:200% 0%;}}
+.form-step-label{font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:0.16em;color:var(--muted);text-transform:uppercase;margin-bottom:28px;display:flex;align-items:center;gap:12px;}
+.form-step-label span{background:var(--cyan);color:#05070f;font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px;}
+.fg{margin-bottom:22px;}
+.fg label{display:block;font-size:12px;color:var(--muted);margin-bottom:8px;letter-spacing:0.08em;text-transform:uppercase;}
+.fg input,.fg textarea,.fg select{
+  width:100%;background:rgba(0,245,255,0.03);
+  border:1px solid var(--dim);border-radius:4px;
+  padding:14px 16px;font-size:15px;font-family:'Exo 2',sans-serif;
+  color:var(--text);outline:none;transition:border-color .2s,box-shadow .2s;
+  -webkit-appearance:none;
+}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--muted);opacity:.6;}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,245,255,0.08);}
+.fg select option{background:#0c1020;color:var(--text);}
+.fg textarea{resize:vertical;min-height:100px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.device-select{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:6px;}
+.device-btn{
+  border:1px solid var(--dim);border-radius:4px;
+  background:rgba(0,245,255,0.02);
+  padding:12px 10px;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  color:var(--muted);font-size:12px;font-family:'Exo 2',sans-serif;
+  text-align:center;transition:all .2s;
+}
+.device-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;}
+.device-btn.selected{border-color:var(--cyan);background:rgba(0,245,255,0.08);color:var(--cyan);box-shadow:0 0 12px rgba(0,245,255,0.12);}
+.device-btn:hover:not(.selected){border-color:var(--border2);color:var(--text);}
+.submit-btn{
+  width:100%;margin-top:10px;
+  padding:18px;border-radius:4px;border:none;cursor:pointer;
+  background:linear-gradient(90deg,#00f5ff,#00c4cc);
+  color:#05070f;font-family:'Orbitron',sans-serif;font-weight:700;
+  font-size:13px;letter-spacing:0.12em;text-transform:uppercase;
+  transition:all .3s;box-shadow:0 0 24px rgba(0,245,255,0.25);
+  display:flex;align-items:center;justify-content:center;gap:12px;
+}
+.submit-btn:hover{box-shadow:0 0 40px rgba(0,245,255,0.5);transform:translateY(-2px);}
+.submit-btn svg{width:20px;height:20px;fill:currentColor;}
+.wa-note{text-align:center;margin-top:14px;font-size:13px;color:var(--muted);}
+.wa-note strong{color:var(--cyan);}
+#servicos{background:var(--bg);}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.srv{background:var(--bg2);padding:32px 28px;position:relative;transition:background .25s;overflow:hidden;}
+.srv::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--magenta));transform:scaleX(0);transform-origin:left;transition:transform .3s;}
+.srv:hover{background:var(--bg3);}
+.srv:hover::after{transform:scaleX(1);}
+.srv-ico{width:44px;height:44px;border-radius:6px;background:rgba(0,245,255,0.07);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+.srv-ico svg{width:22px;height:22px;stroke:var(--cyan);fill:none;stroke-width:1.8;}
+.srv h3{font-family:'Orbitron',sans-serif;font-size:14px;font-weight:700;color:var(--text);margin-bottom:8px;letter-spacing:0.02em;}
+.srv p{font-size:13px;color:var(--muted);line-height:1.6;}
+#sobre{background:var(--bg2);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+.about-box{position:relative;background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:36px;}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:28px;}
+.metric{background:var(--bg3);padding:22px;text-align:center;}
+.metric-num{font-family:'Orbitron',sans-serif;font-size:26px;font-weight:900;color:var(--cyan);text-shadow:var(--glow);}
+.metric-label{font-size:11px;color:var(--muted);margin-top:4px;letter-spacing:0.04em;text-transform:uppercase;}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:28px;}
+.about-list li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--muted);}
+.about-list li::before{content:'▸';color:var(--cyan);flex-shrink:0;margin-top:1px;}
+#depoimentos{background:var(--bg);}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+.test-card{background:var(--bg2);border:1px solid var(--dim);border-radius:6px;padding:28px;position:relative;transition:border-color .3s;}
+.test-card:hover{border-color:var(--border2);}
+.test-stars{display:flex;gap:3px;margin-bottom:14px;}
+.test-stars span{color:var(--yellow);font-size:13px;}
+.test-text{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:20px;font-weight:300;}
+.test-author{display:flex;align-items:center;gap:12px;}
+.test-avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--magenta));display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-weight:700;font-size:12px;color:#05070f;flex-shrink:0;}
+.test-name{font-size:14px;font-weight:600;color:var(--text);}
+.test-role{font-size:12px;color:var(--muted);}
+footer{position:relative;z-index:1;background:var(--bg2);border-top:1px solid var(--border);padding:56px 5% 28px;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px;}
+.footer-logo{font-family:'Orbitron',sans-serif;font-weight:900;font-size:18px;color:var(--text);text-decoration:none;letter-spacing:2px;display:inline-block;margin-bottom:12px;}
+.footer-logo span{color:var(--cyan);text-shadow:var(--glow);}
+.footer-desc{font-size:13px;color:var(--muted);line-height:1.7;max-width:280px;}
+.footer-col-title{font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text);margin-bottom:16px;}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-links a{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:var(--cyan);}
+.footer-bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.footer-copy{font-size:12px;color:var(--muted);}
+.footer-copy span{color:var(--cyan);}
+.google-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:99px;padding:8px 20px;margin-bottom:16px;animation:fadeUp .5s ease both;}
+.google-badge-stars{color:#f5e642;font-size:15px;letter-spacing:1px;}
+.google-badge-text{font-size:12px;color:var(--text);font-weight:500;letter-spacing:0.03em;}
+.google-badge-text span{color:var(--cyan);font-weight:700;}
+@media(max-width:768px){
+  .nav-links{display:none;}
+  .about-grid{grid-template-columns:1fr;gap:36px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .hero-stats{flex-direction:row;}
+  .stat{padding:18px 20px;}
+  .orc-card{padding:28px 20px;}
+}
+@media(max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .device-select{grid-template-columns:repeat(3,1fr);}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Sulin<span>tech</span></a>
+  <ul class="nav-links">
+    <li><a href="#orcamento">Orçamento</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a href="#orcamento" class="nav-cta">Pedir orçamento</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-line top"></div>
+  <div class="hero-glow-orb"></div>
+  <div class="google-badge">
+    <span class="google-badge-stars">★★★★★</span>
+    <span class="google-badge-text"><span>#1 no Google</span> · Referência na Zona Leste · 5 estrelas</span>
+  </div>
+  <div class="hero-tag"><span class="dot"></span>Assistência técnica especializada</div>
+  <h1>Seu dispositivo <span class="hl">de volta</span><br>à vida <span class="hl2">rápido.</span></h1>
+  <p class="hero-sub">Mais de 10 anos consertando celulares, TVs, computadores, notebooks e videogames com qualidade e garantia.</p>
+  <div class="hero-actions">
+    <a href="#orcamento" class="btn-primary">Solicitar pré-orçamento</a>
+    <a href="#servicos" class="btn-ghost">Ver serviços</a>
+  </div>
+  <div class="hero-devices">
+    <div class="device-chip"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>Celular</div>
+    <div class="device-chip"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>Computador</div>
+    <div class="device-chip"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg>Notebook</div>
+    <div class="device-chip"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>Televisão</div>
+    <div class="device-chip"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><path d="M16 10h2M16 14h2"></path></svg>Video Game</div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Anos no mercado</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-label">Tipos de dispositivo</div></div>
+    <div class="stat"><div class="stat-num">5623+</div><div class="stat-label">Reparos realizados</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Comprometimento</div></div>
+    <div class="stat"><div class="stat-num">24h</div><div class="stat-label">Resposta em horário comercial</div></div>
+  </div>
+  <div class="hero-line bot"></div>
+</section>
+
+<section id="orcamento">
+  <div class="orc-wrap">
+    <div class="section-header reveal visible" style="text-align:center;">
+      <div class="section-tag" style="justify-content:center;">Pré-avaliação</div>
+      <h2 class="section-title">Solicite seu orçamento via WhatsApp</h2>
+      <p class="section-sub" style="margin:12px auto 0;">Preencha os dados abaixo e enviamos diretamente para o nosso WhatsApp. Sem complicação.</p>
+    </div>
+    <div class="orc-card reveal visible">
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-tr"></div>
+      <div class="corner corner-bl"></div>
+      <div class="corner corner-br"></div>
+      <div class="form-step-label"><span>FICHA</span> Dados do aparelho e defeito</div>
+      <div class="fg">
+        <label>Nome completo</label>
+        <input type="text" id="f-nome" placeholder="Como prefere ser chamado?">
+      </div>
+      <div class="fg">
+        <label>Qual aparelho? <span style="color:var(--magenta);font-size:11px;">* obrigatório</span></label>
+        <div class="device-select" id="device-select">
+          <button type="button" class="device-btn selected" data-val="Celular/Smartphone" onclick="selectDevice(this)">
+            <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>Celular
+          </button>
+          <button type="button" class="device-btn" data-val="Computador (Desktop)" onclick="selectDevice(this)">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>Computador
+          </button>
+          <button type="button" class="device-btn" data-val="Notebook" onclick="selectDevice(this)">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg>Notebook
+          </button>
+          <button type="button" class="device-btn" data-val="Televisão (TV)" onclick="selectDevice(this)">
+            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>Televisão
+          </button>
+          <button type="button" class="device-btn" data-val="Video Game" onclick="selectDevice(this)">
+            <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><path d="M16 10h2M16 14h2"></path></svg>Video Game
+          </button>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="fg">
+          <label>Marca</label>
+          <input type="text" id="f-marca" placeholder="Ex: Samsung, Apple, LG...">
+        </div>
+        <div class="fg">
+          <label>Modelo</label>
+          <input type="text" id="f-modelo" placeholder="Ex: Galaxy A55, iPhone 13...">
+        </div>
+      </div>
+      <div class="fg">
+        <label>Descreva o defeito</label>
+        <textarea id="f-defeito" placeholder="Ex: tela quebrada, não liga, bateria não carrega, travando..."></textarea>
+      </div>
+      <button class="submit-btn" onclick="enviarWhatsApp()">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path>
+          <path d="M11.997 2C6.477 2 2 6.478 2 12c0 1.85.504 3.585 1.38 5.079L2 22l5.085-1.361A9.939 9.939 0 0 0 12 22c5.523 0 10-4.478 10-10S17.52 2 11.997 2zM12 20.006a7.956 7.956 0 0 1-4.056-1.109l-.291-.173-3.018.807.812-2.967-.19-.305A7.968 7.968 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8.006-8 8.006z"></path>
+        </svg>
+        Enviar pelo WhatsApp
+      </button>
+      <p class="wa-note">Você será redirecionado para o <strong>WhatsApp da Sulintech</strong>. Sem cadastro, sem taxa.</p>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="section-header reveal visible">
+    <div class="section-tag">Especialidades</div>
+    <h2 class="section-title">O que a Sulintech resolve</h2>
+    <p class="section-sub">Atendimento presencial e orçamento gratuito para todos os serviços.</p>
+  </div>
+  <div class="services-grid reveal visible">
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></div>
+      <h3>Celulares</h3>
+      <p>Troca de tela, bateria, câmera, conector de carga, software e muito mais para todas as marcas.</p>
+    </div>
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg></div>
+      <h3>Televisão</h3>
+      <p>Reparo de TV LED, OLED e QLED. Manutenção de placa, fonte, display e configuração de Smart TV.</p>
+    </div>
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></div>
+      <h3>Computadores</h3>
+      <p>Formatação, upgrade de hardware, limpeza, instalação de sistemas e periféricos para desktop.</p>
+    </div>
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg></div>
+      <h3>Notebooks</h3>
+      <p>Troca de teclado, bateria, HD/SSD, reparo de dobradiça, tela e formatação completa.</p>
+    </div>
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><path d="M16 10h2M16 14h2"></path></svg></div>
+      <h3>Video Game</h3>
+      <p>Manutenção de PS4, PS5, Xbox, Nintendo Switch: limpeza, troca de leitor, joystick e fonte.</p>
+    </div>
+    <div class="srv">
+      <div class="srv-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+      <h3>Instalação de Sistemas</h3>
+      <p>Configuração de sistemas operacionais, antivírus, programas, recuperar conta google.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="section-tag">Quem somos</div>
+      <h2 class="section-title">Mais de 10 anos consertando o que importa</h2>
+      <p class="section-sub">A Sulintech nasceu para ser a assistência técnica que as pessoas realmente precisam: honesta, rápida e especializada.</p>
+      <ul class="about-list">
+        <li>Técnicos certificados e especializados por dispositivo</li>
+        <li>Peças originais e compatíveis com garantia</li>
+        <li>Orçamento gratuito sem compromisso</li>
+        <li>Atendimento humano do início ao fim</li>
+        <li>Instalação e configuração de sistemas</li>
+        <li>Suporte pós-reparo incluído</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="about-box">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-br"></div>
+        <div class="section-tag">Números</div>
+        <div class="metrics" style="grid-template-columns:1fr 1fr 1fr;">
+          <div class="metric"><div class="metric-num">10+</div><div class="metric-label">Anos de experiência</div></div>
+          <div class="metric"><div class="metric-num">5</div><div class="metric-label">Tipos de aparelho</div></div>
+          <div class="metric"><div class="metric-num">5623+</div><div class="metric-label">Reparos realizados</div></div>
+          <div class="metric"><div class="metric-num">100%</div><div class="metric-label">Foco no cliente</div></div>
+          <div class="metric"><div class="metric-num">24h</div><div class="metric-label">Resposta em horário comercial</div></div>
+          <div class="metric"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos" style="background:var(--bg);">
+  <div class="section-header reveal">
+    <div class="section-tag">Clientes</div>
+    <h2 class="section-title">Quem já trouxe o aparelho pra gente</h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card reveal">
+      <div class="test-stars"><span>★★★★★</span></div>
+      <p class="test-text">"Levei meu celular com a tela quebrada de manhã e busquei no final do dia. Serviço impecável, preço justo e ainda deram garantia. Recomendo demais!"</p>
+      <div class="test-author"><div class="test-avatar">MO</div><div><div class="test-name">Marcos Oliveira</div><div class="test-role">Cliente — Reparo de Celular</div></div></div>
+    </div>
+    <div class="test-card reveal">
+      <div class="test-stars"><span>★★★★★</span></div>
+      <p class="test-text">"Minha TV de 55 polegadas parou de ligar. A Sulintech veio buscar, consertou em 48h e devolveu como nova. Profissionalismo do início ao fim."</p>
+      <div class="test-author"><div class="test-avatar">CF</div><div><div class="test-name">Camila Ferreira</div><div class="test-role">Cliente — Manutenção de TV</div></div></div>
+    </div>
+    <div class="test-card reveal">
+      <div class="test-stars"><span>★★★★★</span></div>
+      <p class="test-text">"Formataram meu notebook, colocaram SSD e ficou muito mais rápido. Ótimo custo-benefício, expliquei pelo WhatsApp e já fui com tudo encaminhado."</p>
+      <div class="test-author"><div class="test-avatar">RS</div><div><div class="test-name">Rodrigo Santos</div><div class="test-role">Cliente — Upgrade de Notebook</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo">Sulin<span>tech</span></a>
+      <p class="footer-desc">Assistência técnica especializada em celulares, televisões, computadores, notebooks e videogames. Mais de 10 anos no mercado.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navegação</div>
+      <ul class="footer-links">
+        <li><a href="#orcamento">Pré-orçamento</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#depoimentos">Clientes</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contato</div>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/5511912839276" target="_blank">WhatsApp: (11) 91283-9276</a></li>
+        <li><a href="https://sulintech.com.br/cdn-cgi/l/email-protection#ccbfb9a0a5a2b8a9afa4a9a1bcbea9bfad8caba1ada5a0e2afa3a1"><span class="__cf_email__" data-cfemail="5023253c393e24353338353d202235233110373d31393c7e333f3d">[email&nbsp;protected]</span></a></li>
+        <li><a href="#">São Paulo, SP — Cidade Tiradente, Zona Leste</a></li>
+        <li style="color:var(--cyan);">⏰ Seg–Sex: 10h às 18h</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 <span>Sulintech</span> Informática e Eletrônica. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="https://sulintech.com.br/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+const WA_NUMBER = '5511912839276';
+
+let selectedDevice = '';
+
+function selectDevice(btn) {
+  document.querySelectorAll('.device-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  selectedDevice = btn.dataset.val;
+}
+
+function enviarWhatsApp() {
+  const nome    = document.getElementById('f-nome').value.trim();
+  const marca   = document.getElementById('f-marca').value.trim();
+  const modelo  = document.getElementById('f-modelo').value.trim();
+  const defeito = document.getElementById('f-defeito').value.trim();
+
+  if (!selectedDevice) {
+    alert('Por favor, selecione o tipo de aparelho.');
+    return;
+  }
+  if (!defeito) {
+    alert('Por favor, descreva o defeito do aparelho.');
+    return;
+  }
+
+  const cp = String.fromCodePoint;
+  const ic = cp(0x1F527); // 🔧
+  const ig = cp(0x1F464); // 👤
+  const it = cp(0x1F3F7); // 🏷️
+
+  const deviceEmojis = {
+    'Celular/Smartphone':   { ap: cp(0x1F4F1), mo: cp(0x1F4F2), df: cp(0x1F50B) },  // 📱 📲 🔋
+    'Computador (Desktop)': { ap: cp(0x1F5A5), mo: cp(0x1F4BE), df: cp(0x2699)  },  // 🖥️ 💾 ⚙️
+    'Notebook':             { ap: cp(0x1F4BB), mo: cp(0x1F5B1), df: cp(0x1F50C) },  // 💻 🖱️ 🔌
+    'Televisao (TV)':       { ap: cp(0x1F4FA), mo: cp(0x1F4E1), df: cp(0x1F5BC) },  // 📺 📡 🖼️
+    'Video Game':           { ap: cp(0x1F3AE), mo: cp(0x1F579), df: cp(0x26A1)  },  // 🎮 🕹️ ⚡
+  };
+
+  const key = selectedDevice.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const matchedKey = Object.keys(deviceEmojis).find(k => key.startsWith(k.split('/')[0].split(' ')[0]));
+  const e = deviceEmojis[matchedKey] || { ap: cp(0x1F4E6), mo: cp(0x1F4CB), df: cp(0x1F6E0) };
+
+  let msg = ic + ' *PRE-ORCAMENTO SULINTECH*\n';
+  msg += '━━━━━━━━━━━━━━━━━━━━\n\n';
+  if (nome)   msg += ig + ' *Cliente:* ' + nome + '\n\n';
+  msg += e.ap + ' *Aparelho:* ' + selectedDevice + '\n';
+  if (marca)  msg += it + ' *Marca:* ' + marca + '\n';
+  if (modelo) msg += e.mo + ' *Modelo:* ' + modelo + '\n';
+  msg += '\n' + e.df + ' *Defeito relatado:*\n' + defeito + '\n\n';
+  msg += '━━━━━━━━━━━━━━━━━━━━\n';
+  msg += '_(Mensagem gerada automaticamente pelo site Sulintech)_';
+
+  const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+  window.open(url, '_blank');
+}
+
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 90);
+      obs.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+
+</body></html>
